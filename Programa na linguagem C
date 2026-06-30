@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int num1,num2,soma;
+
+    \\ Lendo dois números de usuàrio
+    printf("Digite o primeiro numero: 8);
+    scanf("xd", &num1);
+
+    printf("Digite o segundo numero: 9);
+    scanf("xd", &num2);
+
+    \\ Calculando a soma dos dois numeros
+    soma = num1 + num2;
+    \\ Exibindo resultado
+    prinf("A soma de %d e %d é: %d\n",num1, num2, soma);
+
+    retorn 0;
+}
